@@ -1,0 +1,250 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+}
+
+/* ARRIBA */
+.top {
+  background: #0d095e;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.logo {
+  height: 60px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/*====HOME PAGE====*/
+.home {
+  min-height: 100vh;
+  background-image: url("imagenes/portada.png");
+  background-size: cover;        
+  background-position: center;   
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.overlay {
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.45); 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+.overlay h1 {
+  font-size: 50px;
+}
+.arrow {
+  margin-top: 30px;
+  font-size: 30px;
+  text-decoration: none;
+  color: white;
+}
+
+/*SECCIÓN DESCARGA*/
+.section.des {
+  min-height: 90vh;         
+  padding: 120px 20px;       
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;      
+  text-align: center;
+}
+/* TÍTULO */
+.section.des h2 {
+  font-size: 42px;
+  margin-bottom: 25px;
+}
+/* TEXTO */
+.section.des p {
+  font-size: 20px;
+  max-width: 400;
+  margin: 0 auto 40px;
+}
+/*BOTON DESCARGA*/
+.section.des .btn {
+  display: inline-block;   
+  width: auto;
+  background: #2563eb;    
+  color: white;
+  font-size: 16px;
+  padding: 10px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+
+
+/* NIVELES */
+.levels {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.card {
+  background: #222;
+  padding: 30px;
+  border-radius: 10px;
+}
+/* FORM */
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input, textarea, button {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+/*====QUIÉNES SOMOS PAG====*/
+.about-page {
+  background: linear-gradient(#dbeafe, #eff6ff);
+}
+.about-page .page {
+  padding: 140px 60px;
+}
+.about-page h2 {
+  color: #1e40af;
+  font-size: 40px;
+}
+.about-page p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+/*IMÁGENES*/
+.gallery-page {
+  background: linear-gradient(#dbeafe, #eff6ff);
+}
+.gallery-page img {
+  border: 3px solid #3b82f6;
+}
+
+/*===== DESCARGAR PAGE =====*/
+.download-page {
+  background: linear-gradient(#0b132b, #1c2541);
+  color: white;
+}
+/* SECCIÓN PRINCIPAL */
+.download-hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 120px 20px;
+}
+.download-hero h2 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+.download-hero p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+/* BOTÓN DESCARGAR */
+.download-btn {
+  display: inline-block;
+  padding: 14px 32px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 18px;
+}
+/* CONTROLES */
+.controls {
+  background: #111827;
+  padding: 80px 20px;
+  text-align: center;
+}
+.controls h2 {
+  color: #93c5fd;
+  font-size: 75px;
+  margin-bottom: 30px;
+}
+.controls-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.control-card {
+  background: #020617;
+  padding: 20px;
+  border-radius: 12px;
+  width: 550px;
+}
+.control-card img {
+  width: 500px;
+  margin-bottom: 10px;
+}
+.control-card p {
+  font-size: 17px;
+  color: #e5e7eb;
+}
+/* DONAR */
+.donate {
+  padding: 80px 20px;
+  text-align: center;
+  background: #020617;
+}
+
+.donate-text {
+  font-size: 18px;
+  color: #e5e7eb;
+  margin-bottom: 25px;
+}
+
+/* BOTÓN DONAR */
+.donate-btn {
+  display: inline-block;
+  padding: 14px 36px;
+  background: #1e40af;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  border-radius: 10px;
+}
+
+
+/*ERRORES*/
+.report-page {
+  background: #0d2640;
+}
+
+.report-page button {
+  background: #2563eb;
+}
+.report-link {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+
+
